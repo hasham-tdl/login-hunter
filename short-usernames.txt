@@ -1,4 +1,3 @@
-practice
 admin
 administrator
 root
@@ -7,17 +6,6 @@ user
 guest
 manager
 support
-webmaster
+practice
 test
-info
-adm
-mysql
-oracle
-ftp
-pi
-puppet
-ansible
-ec2-user
-vagrant
-azureuser
 student
