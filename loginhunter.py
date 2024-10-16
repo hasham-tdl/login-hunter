@@ -13,6 +13,21 @@ import time
 from selenium.webdriver.chrome.options import Options
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
+
+def title():
+    print(r"""
+        _                 _         _   _             _            
+        | |               (_)       | | | |           | |           
+        | |     ___   __ _ _ _ __   | |_| |_   _ _ __ | |_ ___ _ __ 
+        | |    / _ \ / _` | | '_ \  |  _  | | | | '_ \| __/ _ \ '__|
+        | |___| (_) | (_| | | | | | | | | | |_| | | | | ||  __/ |   
+        \_____/\___/ \__, |_|_| |_| \_| |_/\__,_|_| |_|\__\___|_|   
+                    __/ |                                         
+                    |___/
+    """)
+
+
 # Initialize Censys Search API client
 
 def initialize_client():
@@ -489,4 +504,5 @@ def censys_process():
         input("Press enter to exit")
 
 if __name__ == '__main__':
+    title()
     censys_process()
